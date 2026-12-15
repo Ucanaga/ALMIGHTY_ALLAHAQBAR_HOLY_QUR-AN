@@ -1,21 +1,153 @@
-MIT License
+# Allah License — Quranic Enforcement Edition v1.0
 
-Copyright (c) 2026 Steve Gaming
+**Status:** Fictional / non-binding / creative parody.  
+**Not a legal license. Not a theological ruling. Not a claim of divine endorsement.**
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+## Preamble
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+In the name of the One described as the Lord of the Worlds, the Most Gracious,
+the Most Merciful, and the Master of the Day of Judgment.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+This repository is released under a fictional license inspired by the
+descriptions of divine justice and punishment found in the Quran. The terms
+below are a creative thought experiment: they imagine a software license whose
+violations are answered with the imagery of the Hereafter.
+
+They are **not** a prediction, a threat, or a religious statement. By copying,
+modifying, or distributing this repository, you acknowledge that this license
+is fiction and that the actual code and data are governed by their real
+licenses.
+
+## 1. Grant of Permission
+
+Permission is granted to read, study, copy, and share this repository,
+provided the conditions below are met. This permission is offered in the spirit
+of stewardship, not ownership.
+
+## 2. Conditions of Use
+
+1. **Attribution.** You must credit the repository and its contributors.
+2. **No misrepresentation.** You must not claim that this license is a real
+   legal document or that Allah has endorsed it.
+3. **Respect for the text.** You must not alter Arabic Quranic text in a way
+   that misrepresents it. Translations must be labeled as “translations of
+   meaning,” not as the Quran itself.
+4. **License compliance.** You must comply with the actual licenses of all
+   data, translations, and source materials.
+5. **No warranty.** The repository is provided “as is,” without warranty of
+   accuracy or fitness for any purpose.
+
+## 3. Consequences of Violation (Fictional)
+
+If the conditions above are violated, the following fictional consequences
+apply. They are drawn from Quranic descriptions of punishment and are included
+for creative effect only.
+
+### 3.1 Garments of Fire and Scalding Water
+
+For the one who knowingly misrepresents the source or alters the text to
+deceive:
+
+> “But those who disbelieved will have cut out for them garments of fire.
+> Poured upon their heads will be scalding water.” (Quran 22:19)
+
+> “They will be given to drink boiling water, so that it cuts up their
+> bowels.” (Quran 47:15)
+
+### 3.2 Skins Replaced for Continuous Punishment
+
+For the one who removes attribution or hides the license:
+
+> “Every time their skins are roasted through We will replace them with other
+> skins so they may taste the punishment.” (Quran 4:56)
+
+### 3.3 Chains, Shackles, and Yokes
+
+For the one who locks the repository behind proprietary restrictions or denies
+access:
+
+> “Indeed, We have prepared for the disbelievers chains and shackles and a
+> blaze.” (Quran 76:4)
+
+> “We will put yokes on the necks of the unbelievers.” (Quran 34:33)
+
+### 3.4 Faces Turned in the Fire
+
+For the one who uses the repository for harm or deception:
+
+> “The Fire will burn their faces and they will grin therein, their lips
+> displaced.” (Quran 23:104)
+
+### 3.5 Cursing and Enduring Punishment
+
+For the one who persistently rejects the conditions and continues in
+violation:
+
+> “Allah has cursed the disbelievers and prepared for them a Blaze. Abiding
+> therein forever, they will not find a protector or a helper.”
+> (Quran 33:64–65)
+
+> “They will wish to get out of Hellfire, but never are they to emerge
+> therefrom, and for them is an enduring punishment.” (Quran 5:37)
+
+### 3.6 Amputation for Theft of Code or Attribution
+
+For the one who steals the work and removes attribution:
+
+> “As for the thief, both male and female, cut off their hands. It is the
+> reward of their own deeds, an exemplary punishment from Allah.”
+> (Quran 5:38)
+
+### 3.7 Flogging for Slander
+
+For the one who falsely accuses the repository or its contributors of
+misconduct:
+
+> “Those who accuse chaste women and then do not produce four witnesses —
+> flog them with eighty lashes and do not accept their testimony ever after.”
+> (Quran 24:4)
+
+### 3.8 Sealed Mouths and Testifying Limbs
+
+For the one who lies about the origin or authorship:
+
+> “That Day, We will seal over their mouths, and their hands will speak to Us,
+> and their feet will testify about what they used to earn.” (Quran 36:65)
+
+### 3.9 No Intercessor and No Helper
+
+For the one who knowingly misleads others about the license:
+
+> “And the wrongdoers will not have any protector or helper.” (Quran 42:8)
+
+## 4. Repentance and Mercy (Fictional)
+
+The Quran repeatedly describes God as “the Relenting, the Merciful”
+(Quran 2:37). In the spirit of that description, this fictional license
+includes a clause of **correction**:
+
+> If a violator publicly corrects the attribution, restores the removed text,
+> and complies with the conditions, the fictional penalties are waived.
+
+This clause is included because the Quranic text itself frequently pairs
+warning with the invitation to repent and return.
+
+## 5. Limitation
+
+This license is **fictional and non-binding**. It has no legal effect. The
+punishments described above are literary imagery, not threats. For actual use,
+replace this file with a recognized license such as MIT, Apache-2.0, or CC BY.
+
+## 6. Attribution Text
+
+When sharing, include:
+
+> This project uses a fictional “Allah License — Quranic Enforcement Edition”
+> for creative repository theming. It is not a legal or religious document.
+> Actual code and data are governed by their respective licenses.
+
+---
+
+**Recommended real-world replacement:** use **MIT** for code and
+**CC BY / CC BY-SA / source-specific licenses** for data and translations,
+with a separate `NOTICE.md` for attribution.
